@@ -48,6 +48,14 @@ Intégrations retenues pour cette famille dans le [lot 3 (décision Go / No-Go)]
 | `samsung_knox` | Samsung Knox Asset Intelligence | APPROVE | Sentinel |
 | `valimail` | Valimail Enforce | APPROVE | Sentinel (ValimailEnforce) |
 
+Lot 4 ([décision Go / No-Go détaillée](docs/lot4-go-no-go.md)) :
+
+| Package | Produit | Décision | Preuve de demande |
+|---|---|---|---|
+| `postfix` | Postfix | APPROVE | Discuss : plusieurs fils, dont une demande d'intégration officielle ; Datadog postfix ; Google SecOps |
+| `seraphic` | Seraphic Security | APPROVE | Sentinel : SeraphicSecurity |
+| `talon` | Talon (Prisma Access Browser) | HOLD | Sentinel : Talon ; Google SecOps ; racheté par Palo Alto Networks, à confirmer |
+
 ## Autres familles
 
 - [elastic-identity-integrations](https://github.com/zmour/elastic-identity-integrations) : les sources d'identité, d'IAM et de PAM
